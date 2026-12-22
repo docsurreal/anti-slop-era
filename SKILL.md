@@ -3,7 +3,7 @@ name: anti-slop-poster
 description: Design intentional posters, flyers and print pieces using subject-driven concepts, visual references and a critical design audit.
 metadata:
   author: Doc Surreal
-  version: 1.4.0
+  version: 1.5.0
 ---
 
 # Anti-Slop Poster
@@ -80,6 +80,8 @@ Example agent research record (schema illustration; populate only verified infor
 
 ## 4. Composition
 
+Read [DESIGN-FUNDAMENTALS.md](./DESIGN-FUNDAMENTALS.md) for typography, visual weight, hierarchy, spacing, margins, padding, grids and icon library guidance. Before building, determine the reading order and focal point, assign type roles and weights, choose a coherent spacing/grid strategy and select icons only when they communicate something necessary. Use the linked official icon sources and record the actual asset and license if used. Treat sample scales as adaptable starting points.
+
 - Establish a clear focal point and reading order. Use extreme scale when appropriate.
 - Use a deliberate grid, negative space, alignment and optical balance. Asymmetry, symmetry, overlap and hard cropping are tools, not requirements.
 - Give typography a point of view. Default to at most two typefaces; use purposeful weight, leading, tracking and case.
@@ -107,5 +109,6 @@ Inspect the rendered design before delivery whenever possible. Fix failures and 
 5. Are typography, palette, spacing and imagery coherent?
 6. Are references used as principles rather than copied compositions?
 7. Does the output satisfy the requested dimensions and production requirements?
+8. Do visual weight, type roles, spacing, margins, padding and alignment support the reading order? Are any icons meaningful, consistent, accessible where relevant, and sourced?
 
 Deliver the poster for human review and a brief statement of its concept and audit changes. The designer decides whether the result is accepted; never claim their approval without their confirmation. Disclose any unverified checks. Avoid lengthy design recaps unless requested.

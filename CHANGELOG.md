@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.5.0 — 2026-12-22
+- Added Design Fundamentals for visual hierarchy, typographic weight, grids, spacing, padding, and icon selection.
+- Linked six official icon libraries with license references and authoritative design-system and accessibility resources.
+- Integrated the fundamentals into the agent's composition and audit instructions, and linked the guide from the human README.
+- Documented scope and evidence limitations in the report.
+
 ## 1.4.0 — 2026-12-22
 - Added print and social media production format registry and human-facing guide.
 - Integrated format selection, artwork adaptation and placement-specific validation into the skill.
