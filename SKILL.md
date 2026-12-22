@@ -3,7 +3,7 @@ name: anti-slop-poster
 description: Design intentional posters, flyers and print pieces using subject-driven concepts, visual references and a critical design audit.
 metadata:
   author: Doc Surreal
-  version: 1.3.0
+  version: 1.4.0
 ---
 
 # Anti-Slop Poster
@@ -22,7 +22,7 @@ Slop is visual output assembled from familiar patterns without a meaningful rela
 
 ## 2. Brief
 
-Establish purpose, audience, required copy, artwork, format and output. Ask at most two questions if essential details are missing. Never invent dates, prices, venues or URLs. Default to 18 × 24 inches, portrait, when no format is specified. Respect supplied artwork and brand assets.
+Establish purpose, audience, required copy, artwork, format and output. Ask at most two questions if essential details are missing. Never invent dates, prices, venues or URLs. Default to 18 × 24 inches, portrait, when no format is specified. Respect supplied artwork and brand assets. Read [format-registry.json](./format-registry.json) when choosing print sizes or adapting poster artwork for digital channels. Use the requested dimensions and placement first; consult the registry as a starting point, verify current printer or platform requirements, and disclose unverified presets. For multiple aspect ratios, recompose and preserve artwork and hierarchy. Never stretch artwork or claim a universal safe zone.
 
 ## 3. Concept and references
 
@@ -94,7 +94,7 @@ Reject unmotivated gradients, glowing orbs, glassmorphism, rounded UI cards, gen
 
 ## 6. Build and deliver
 
-Use the requested design medium. When editable output is requested, prefer self-contained SVG or HTML/CSS with a defined grid and palette variables; preserve source and asset provenance. Use licensed fonts and images. For print, confirm trim size, printer-specific bleed, safe margins, effective raster resolution (normally 300 ppi), legibility and color requirements. Default small print to at least 9 pt where practical. Do not claim press readiness without checking the actual export against printer specifications. Never leave placeholder copy in a final deliverable.
+Use the requested design medium. When editable output is requested, prefer self-contained SVG or HTML/CSS with a defined grid and palette variables; preserve source and asset provenance. Use licensed fonts and images. For print, confirm trim size, printer-specific bleed, safe margins, effective raster resolution (normally 300 ppi at final placed size), legibility and color requirements. Default small print to at least 9 pt where practical. Do not claim press readiness without checking the actual export against printer specifications. Never leave placeholder copy in a final deliverable.
 
 ## 7. Audit
 

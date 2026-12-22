@@ -1,0 +1,615 @@
+{
+  "name": "Anti-Slop Era | Production Format Registry",
+  "version": "1.0.0",
+  "updated_on": "2026-12-22",
+  "units": {
+    "digital": "pixels",
+    "print_resolution": "ppi"
+  },
+  "print_posters": {
+    "notes": "Trim size only. 300 PPI is a common raster target, not a universal printer requirement. Inch and ISO mm source units are canonical; other units rounded. Ask the printer for bleed, safe area, effective image resolution, color and output format.",
+    "default_bleed_example": {
+      "inches_per_edge": 0.125,
+      "mm_per_edge": 3.175,
+      "notes": "3 mm is a separate common metric setting, not an exact conversion. Confirm with printer."
+    },
+    "us_standard": [
+      {
+        "name": "Letter / Flyer",
+        "inches": {
+          "width": 8.5,
+          "height": 11
+        },
+        "mm": {
+          "width": 216,
+          "height": 279
+        },
+        "pixels_300ppi": {
+          "width": 2550,
+          "height": 3300
+        },
+        "aspect_ratio": "17:22",
+        "canonical_unit": "inches"
+      },
+      {
+        "name": "Tabloid / Small Poster",
+        "inches": {
+          "width": 11,
+          "height": 17
+        },
+        "mm": {
+          "width": 279,
+          "height": 432
+        },
+        "pixels_300ppi": {
+          "width": 3300,
+          "height": 5100
+        },
+        "aspect_ratio": "11:17",
+        "canonical_unit": "inches"
+      },
+      {
+        "name": "Medium Poster (ARCH C)",
+        "inches": {
+          "width": 18,
+          "height": 24
+        },
+        "mm": {
+          "width": 457,
+          "height": 610
+        },
+        "pixels_300ppi": {
+          "width": 5400,
+          "height": 7200
+        },
+        "aspect_ratio": "3:4",
+        "canonical_unit": "inches"
+      },
+      {
+        "name": "Large Poster (ARCH D)",
+        "inches": {
+          "width": 24,
+          "height": 36
+        },
+        "mm": {
+          "width": 610,
+          "height": 914
+        },
+        "pixels_300ppi": {
+          "width": 7200,
+          "height": 10800
+        },
+        "aspect_ratio": "2:3",
+        "canonical_unit": "inches"
+      },
+      {
+        "name": "Movie Poster (One-Sheet)",
+        "inches": {
+          "width": 27,
+          "height": 40
+        },
+        "mm": {
+          "width": 686,
+          "height": 1016
+        },
+        "pixels_300ppi": {
+          "width": 8100,
+          "height": 12000
+        },
+        "aspect_ratio": "27:40",
+        "canonical_unit": "inches"
+      },
+      {
+        "name": "Research / Display Poster",
+        "inches": {
+          "width": 36,
+          "height": 48
+        },
+        "mm": {
+          "width": 914,
+          "height": 1219
+        },
+        "pixels_300ppi": {
+          "width": 10800,
+          "height": 14400
+        },
+        "aspect_ratio": "3:4",
+        "canonical_unit": "inches"
+      }
+    ],
+    "iso_international": [
+      {
+        "name": "A4",
+        "inches": {
+          "width": 8.268,
+          "height": 11.693
+        },
+        "mm": {
+          "width": 210,
+          "height": 297
+        },
+        "pixels_300ppi": {
+          "width": 2480,
+          "height": 3508
+        },
+        "aspect_ratio": "70:99",
+        "nominal_aspect_ratio": "1:√2",
+        "canonical_unit": "mm"
+      },
+      {
+        "name": "A3",
+        "inches": {
+          "width": 11.693,
+          "height": 16.535
+        },
+        "mm": {
+          "width": 297,
+          "height": 420
+        },
+        "pixels_300ppi": {
+          "width": 3508,
+          "height": 4961
+        },
+        "aspect_ratio": "99:140",
+        "nominal_aspect_ratio": "1:√2",
+        "canonical_unit": "mm"
+      },
+      {
+        "name": "A2",
+        "inches": {
+          "width": 16.535,
+          "height": 23.386
+        },
+        "mm": {
+          "width": 420,
+          "height": 594
+        },
+        "pixels_300ppi": {
+          "width": 4961,
+          "height": 7016
+        },
+        "aspect_ratio": "70:99",
+        "nominal_aspect_ratio": "1:√2",
+        "canonical_unit": "mm"
+      },
+      {
+        "name": "A1",
+        "inches": {
+          "width": 23.386,
+          "height": 33.11
+        },
+        "mm": {
+          "width": 594,
+          "height": 841
+        },
+        "pixels_300ppi": {
+          "width": 7016,
+          "height": 9933
+        },
+        "aspect_ratio": "594:841",
+        "nominal_aspect_ratio": "1:√2",
+        "canonical_unit": "mm"
+      },
+      {
+        "name": "A0",
+        "inches": {
+          "width": 33.11,
+          "height": 46.811
+        },
+        "mm": {
+          "width": 841,
+          "height": 1189
+        },
+        "pixels_300ppi": {
+          "width": 9933,
+          "height": 14043
+        },
+        "aspect_ratio": "29:41",
+        "nominal_aspect_ratio": "1:√2",
+        "canonical_unit": "mm"
+      }
+    ]
+  },
+  "social_media": {
+    "notes": "Production working presets, not a comprehensive certification of 2026 platform rules. Individual statuses distinguish documented guidance from user-supplied targets. Confirm current platform and placement before publishing. Ratios are exact reduced integers; nominal ratios are supplied design conventions.",
+    "vertical_safe_zone_heuristic": {
+      "canvas": {
+        "width": 1080,
+        "height": 1920
+      },
+      "top_px": 250,
+      "bottom_px": 350,
+      "status": "user_supplied_working_heuristic",
+      "notes": "Not a universal platform requirement; actual overlays depend on placement, device, caption and ad UI. Check left/right UI as well and preview."
+    },
+    "instagram": {
+      "profile_photo": {
+        "width": 320,
+        "height": 320,
+        "aspect_ratio": "1:1",
+        "nominal_aspect_ratio": "1:1",
+        "status": "user_supplied_working_preset"
+      },
+      "feed_portrait_recommended": {
+        "width": 1080,
+        "height": 1350,
+        "aspect_ratio": "4:5",
+        "nominal_aspect_ratio": "4:5",
+        "status": "within_documented_photo_range",
+        "source_url": "https://srt.facebook.com/help/instagram/1631821640426723/",
+        "checked_on": "2026-12-22"
+      },
+      "feed_grid_native": {
+        "width": 1080,
+        "height": 1440,
+        "aspect_ratio": "3:4",
+        "nominal_aspect_ratio": "3:4",
+        "status": "within_documented_photo_range",
+        "source_url": "https://srt.facebook.com/help/instagram/1631821640426723/",
+        "checked_on": "2026-12-22",
+        "notes": "3:4 photo uploads supported; grid cropping and placement may differ."
+      },
+      "feed_square": {
+        "width": 1080,
+        "height": 1080,
+        "aspect_ratio": "1:1",
+        "nominal_aspect_ratio": "1:1",
+        "status": "within_documented_photo_range",
+        "source_url": "https://srt.facebook.com/help/instagram/1631821640426723/",
+        "checked_on": "2026-12-22"
+      },
+      "feed_landscape": {
+        "width": 1080,
+        "height": 566,
+        "aspect_ratio": "540:283",
+        "nominal_aspect_ratio": "1.91:1",
+        "status": "within_documented_photo_range",
+        "source_url": "https://srt.facebook.com/help/instagram/1631821640426723/",
+        "checked_on": "2026-12-22"
+      },
+      "story_and_reel": {
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16",
+        "nominal_aspect_ratio": "9:16",
+        "status": "user_supplied_working_preset"
+      }
+    },
+    "facebook": {
+      "profile_photo": {
+        "width": 320,
+        "height": 320,
+        "aspect_ratio": "1:1",
+        "nominal_aspect_ratio": "1:1",
+        "status": "documented_minimum_recommendation",
+        "source_url": "https://en-gb.facebook.com/business/learn/lessons/facebook-creator-page",
+        "checked_on": "2026-12-22"
+      },
+      "page_cover_photo": {
+        "width": 851,
+        "height": 315,
+        "aspect_ratio": "851:315",
+        "nominal_aspect_ratio": "851:315",
+        "status": "documented_recommendation",
+        "source_url": "https://en-gb.facebook.com/business/learn/lessons/facebook-creator-page",
+        "checked_on": "2026-12-22"
+      },
+      "event_cover_photo": {
+        "width": 1920,
+        "height": 1080,
+        "aspect_ratio": "16:9",
+        "nominal_aspect_ratio": "16:9",
+        "status": "user_supplied_working_preset"
+      },
+      "group_cover_photo": {
+        "width": 1640,
+        "height": 856,
+        "aspect_ratio": "205:107",
+        "nominal_aspect_ratio": "1.91:1",
+        "status": "user_supplied_working_preset"
+      },
+      "feed_portrait": {
+        "width": 1080,
+        "height": 1350,
+        "aspect_ratio": "4:5",
+        "nominal_aspect_ratio": "4:5",
+        "status": "user_supplied_working_preset"
+      },
+      "feed_square": {
+        "width": 1080,
+        "height": 1080,
+        "aspect_ratio": "1:1",
+        "nominal_aspect_ratio": "1:1",
+        "status": "user_supplied_working_preset"
+      },
+      "link_preview": {
+        "width": 1200,
+        "height": 630,
+        "aspect_ratio": "40:21",
+        "nominal_aspect_ratio": "1.91:1",
+        "status": "user_supplied_working_preset"
+      },
+      "story_and_reel": {
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16",
+        "nominal_aspect_ratio": "9:16",
+        "status": "user_supplied_working_preset"
+      }
+    },
+    "x_twitter": {
+      "profile_photo": {
+        "width": 400,
+        "height": 400,
+        "aspect_ratio": "1:1",
+        "nominal_aspect_ratio": "1:1",
+        "status": "documented_recommendation",
+        "source_url": "https://help.x.com/en/managing-your-account/how-to-customize-your-profile",
+        "checked_on": "2026-12-22"
+      },
+      "header_banner": {
+        "width": 1500,
+        "height": 500,
+        "aspect_ratio": "3:1",
+        "nominal_aspect_ratio": "3:1",
+        "status": "documented_recommendation",
+        "source_url": "https://help.x.com/en/managing-your-account/how-to-customize-your-profile",
+        "checked_on": "2026-12-22"
+      },
+      "in_stream_landscape": {
+        "width": 1600,
+        "height": 900,
+        "aspect_ratio": "16:9",
+        "nominal_aspect_ratio": "16:9",
+        "status": "user_supplied_working_preset"
+      },
+      "in_stream_square": {
+        "width": 1080,
+        "height": 1080,
+        "aspect_ratio": "1:1",
+        "nominal_aspect_ratio": "1:1",
+        "status": "user_supplied_working_preset"
+      },
+      "link_card": {
+        "width": 1200,
+        "height": 628,
+        "aspect_ratio": "300:157",
+        "nominal_aspect_ratio": "1.91:1",
+        "status": "user_supplied_working_preset"
+      }
+    },
+    "linkedin": {
+      "profile_photo": {
+        "width": 400,
+        "height": 400,
+        "aspect_ratio": "1:1",
+        "nominal_aspect_ratio": "1:1",
+        "status": "user_supplied_working_preset"
+      },
+      "personal_cover_banner": {
+        "width": 1584,
+        "height": 396,
+        "aspect_ratio": "4:1",
+        "nominal_aspect_ratio": "4:1",
+        "status": "documented_recommendation",
+        "source_url": "https://www.linkedin.com/help/linkedin/answer/a568217",
+        "checked_on": "2026-12-22"
+      },
+      "company_cover_banner": {
+        "width": 1512,
+        "height": 256,
+        "aspect_ratio": "189:32",
+        "nominal_aspect_ratio": "5.9:1",
+        "status": "documented_recommendation",
+        "source_url": "https://www.linkedin.com/help/lms/answer/a570368",
+        "checked_on": "2026-12-22"
+      },
+      "company_cover_banner_legacy": {
+        "width": 1128,
+        "height": 191,
+        "aspect_ratio": "1128:191",
+        "nominal_aspect_ratio": "5.9:1",
+        "status": "legacy_supplied_preset",
+        "source_url": "https://www.linkedin.com/help/lms/answer/a570368",
+        "checked_on": "2026-12-22",
+        "notes": "Retained supplied 1128 × 191 as legacy working preset; use documented 1512 × 256 default for LinkedIn Pages."
+      },
+      "feed_square": {
+        "width": 1200,
+        "height": 1200,
+        "aspect_ratio": "1:1",
+        "nominal_aspect_ratio": "1:1",
+        "status": "user_supplied_working_preset"
+      },
+      "feed_portrait": {
+        "width": 1080,
+        "height": 1350,
+        "aspect_ratio": "4:5",
+        "nominal_aspect_ratio": "4:5",
+        "status": "user_supplied_working_preset"
+      },
+      "link_preview": {
+        "width": 1200,
+        "height": 627,
+        "aspect_ratio": "400:209",
+        "nominal_aspect_ratio": "1.91:1",
+        "status": "user_supplied_working_preset"
+      }
+    },
+    "tiktok": {
+      "profile_photo": {
+        "width": 200,
+        "height": 200,
+        "aspect_ratio": "1:1",
+        "nominal_aspect_ratio": "1:1",
+        "status": "user_supplied_working_preset"
+      },
+      "video_and_photo_post": {
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16",
+        "nominal_aspect_ratio": "9:16",
+        "status": "working_preset_ad_ratio_supported",
+        "source_url": "https://ads.tiktok.com/resources/help/article/tiktok-auction-in-feed-ads",
+        "checked_on": "2026-12-22",
+        "notes": "Official ad guide supports 9:16; organic photo/video requirements vary and were not verified."
+      }
+    },
+    "youtube": {
+      "profile_photo": {
+        "width": 800,
+        "height": 800,
+        "aspect_ratio": "1:1",
+        "nominal_aspect_ratio": "1:1",
+        "status": "user_supplied_working_preset"
+      },
+      "channel_banner": {
+        "width": 2560,
+        "height": 1440,
+        "aspect_ratio": "16:9",
+        "nominal_aspect_ratio": "16:9",
+        "status": "documented_recommendation",
+        "source_url": "https://support.google.com/youtube/answer/10456525",
+        "checked_on": "2026-12-22",
+        "safe_zone": {
+          "reference_canvas": {
+            "width": 2048,
+            "height": 1152
+          },
+          "documented": {
+            "width": 1235,
+            "height": 338
+          },
+          "recommended_canvas_estimate": {
+            "width": 1544,
+            "height": 423
+          },
+          "note": "Estimated proportional area on 2560 × 1440, rounded; preview device crops. Original supplied 1546 × 423 is a working approximation."
+        }
+      },
+      "video_thumbnail_hd": {
+        "width": 1280,
+        "height": 720,
+        "aspect_ratio": "16:9",
+        "nominal_aspect_ratio": "16:9",
+        "status": "alternative_working_preset",
+        "source_url": "https://support.google.com/youtube/answer/72431",
+        "checked_on": "2026-12-22",
+        "notes": "3840 × 2160 is the documented current recommendation; 1280 × 720 remains a design working preset, not a current recommendation."
+      },
+      "video_thumbnail_4k": {
+        "width": 3840,
+        "height": 2160,
+        "aspect_ratio": "16:9",
+        "nominal_aspect_ratio": "16:9",
+        "status": "documented_recommendation",
+        "source_url": "https://support.google.com/youtube/answer/72431",
+        "checked_on": "2026-12-22"
+      },
+      "shorts": {
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16",
+        "nominal_aspect_ratio": "9:16",
+        "status": "user_supplied_working_preset"
+      },
+      "community_post": {
+        "width": 1080,
+        "height": 1080,
+        "aspect_ratio": "1:1",
+        "nominal_aspect_ratio": "1:1",
+        "status": "user_supplied_working_preset"
+      }
+    },
+    "pinterest": {
+      "profile_photo": {
+        "width": 165,
+        "height": 165,
+        "aspect_ratio": "1:1",
+        "nominal_aspect_ratio": "1:1",
+        "status": "user_supplied_working_preset"
+      },
+      "standard_pin": {
+        "width": 1000,
+        "height": 1500,
+        "aspect_ratio": "2:3",
+        "nominal_aspect_ratio": "2:3",
+        "status": "documented_ad_recommendation",
+        "source_url": "https://help.pinterest.com/en-gb/business/article/promoted-pins-overview",
+        "checked_on": "2026-12-22"
+      },
+      "square_pin": {
+        "width": 1000,
+        "height": 1000,
+        "aspect_ratio": "1:1",
+        "nominal_aspect_ratio": "1:1",
+        "status": "user_supplied_working_preset"
+      },
+      "idea_pin_story": {
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16",
+        "nominal_aspect_ratio": "9:16",
+        "status": "user_supplied_working_preset",
+        "notes": "Historical naming supplied by user; verify current Pin type and placement availability before export."
+      }
+    },
+    "threads": {
+      "profile_photo": {
+        "width": 400,
+        "height": 400,
+        "aspect_ratio": "1:1",
+        "nominal_aspect_ratio": "1:1",
+        "status": "user_supplied_working_preset"
+      },
+      "feed_square": {
+        "width": 1080,
+        "height": 1080,
+        "aspect_ratio": "1:1",
+        "nominal_aspect_ratio": "1:1",
+        "status": "user_supplied_working_preset"
+      },
+      "feed_portrait": {
+        "width": 1080,
+        "height": 1350,
+        "aspect_ratio": "4:5",
+        "nominal_aspect_ratio": "4:5",
+        "status": "user_supplied_working_preset"
+      },
+      "vertical_video": {
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16",
+        "nominal_aspect_ratio": "9:16",
+        "status": "user_supplied_working_preset"
+      }
+    },
+    "snapchat": {
+      "profile_photo": {
+        "width": 320,
+        "height": 320,
+        "aspect_ratio": "1:1",
+        "nominal_aspect_ratio": "1:1",
+        "status": "user_supplied_working_preset"
+      },
+      "story_and_spotlight": {
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16",
+        "nominal_aspect_ratio": "9:16",
+        "status": "user_supplied_working_preset"
+      }
+    }
+  },
+  "sources": {
+    "instagram": "https://srt.facebook.com/help/instagram/1631821640426723/",
+    "facebook": "https://en-gb.facebook.com/business/learn/lessons/facebook-creator-page",
+    "x": "https://help.x.com/en/managing-your-account/how-to-customize-your-profile",
+    "linkedin_page": "https://www.linkedin.com/help/lms/answer/a570368",
+    "linkedin_profile": "https://www.linkedin.com/help/linkedin/answer/a568217",
+    "tiktok": "https://ads.tiktok.com/resources/help/article/tiktok-auction-in-feed-ads",
+    "youtube_banner": "https://support.google.com/youtube/answer/10456525",
+    "youtube_thumb": "https://support.google.com/youtube/answer/72431",
+    "pinterest": "https://help.pinterest.com/en-gb/business/article/promoted-pins-overview"
+  }
+}
