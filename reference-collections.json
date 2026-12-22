@@ -1,0 +1,157 @@
+{
+  "name": "Anti-Slop Era Historical Reference Collections",
+  "version": "1.0.0",
+  "status": "Documented reference sources; live API requests not tested",
+  "sources": [
+    {
+      "id": "letterform-archive",
+      "name": "Letterform Archive",
+      "human_url": "https://letterformarchive.org/online-archive/",
+      "agent_access": "web",
+      "agent_documentation_url": null,
+      "focus": "Typography, lettering, design and printing techniques",
+      "suggested_queries": [
+        "letterpress",
+        "experimental typography",
+        "type specimens"
+      ],
+      "rights": "Check the individual object record before reuse.",
+      "access_notes": "No supported public API verified; use collection pages."
+    },
+    {
+      "id": "cooper-hewitt",
+      "name": "Cooper Hewitt, Smithsonian Design Museum",
+      "human_url": "https://collection.cooperhewitt.org/",
+      "agent_access": "graphql",
+      "agent_documentation_url": "https://apidocs.cooperhewitt.org/the-api/",
+      "focus": "Design objects, historical and modern graphic design",
+      "suggested_queries": [
+        "poster",
+        "typography",
+        "exhibition design"
+      ],
+      "rights": "Check the individual object record before reuse.",
+      "access_notes": "Anonymous access is rate limited. GraphQL endpoint is https://api.cooperhewitt.org/."
+    },
+    {
+      "id": "moma",
+      "name": "Museum of Modern Art",
+      "human_url": "https://www.moma.org/collection/",
+      "agent_access": "dataset",
+      "agent_documentation_url": "https://github.com/MuseumofModernArt/collection",
+      "focus": "Modernist graphics and graphic design movements",
+      "suggested_queries": [
+        "poster",
+        "Bauhaus",
+        "graphic design"
+      ],
+      "rights": "Check the individual object record before reuse.",
+      "access_notes": "Collection metadata dataset; consult object records for images and rights."
+    },
+    {
+      "id": "loc",
+      "name": "Library of Congress Artist Posters",
+      "human_url": "https://www.loc.gov/pictures/collection/pos/",
+      "agent_access": "json-http",
+      "agent_documentation_url": "https://www.loc.gov/apis/additional-apis/prints-and-photographs-api/",
+      "focus": "Historical advertising, public information and print",
+      "suggested_queries": [
+        "lithograph poster",
+        "WPA poster",
+        "travel poster"
+      ],
+      "rights": "Check the individual object record before reuse.",
+      "access_notes": "For general search, see https://www.loc.gov/apis/json-and-yaml. JSON query format: https://www.loc.gov/search/?q=poster&fo=json."
+    },
+    {
+      "id": "pgda",
+      "name": "People’s Graphic Design Archive",
+      "human_url": "https://peoplesgdarchive.org/advanced-search",
+      "agent_access": "web",
+      "agent_documentation_url": null,
+      "focus": "Vernacular, community, and underrepresented design histories",
+      "suggested_queries": [
+        "community flyer",
+        "protest poster",
+        "music flyer"
+      ],
+      "rights": "Check the individual object record before reuse.",
+      "access_notes": "No supported public API verified; use advanced search."
+    },
+    {
+      "id": "poster-house",
+      "name": "Poster House",
+      "human_url": "https://collection-open.posterhouse.org/",
+      "agent_access": "web",
+      "agent_documentation_url": null,
+      "focus": "International posters from the late nineteenth century onward",
+      "suggested_queries": [
+        "Art Nouveau",
+        "transit",
+        "theatrical poster"
+      ],
+      "rights": "Check the individual object record before reuse.",
+      "access_notes": "No supported public API verified; use object pages."
+    },
+    {
+      "id": "vam",
+      "name": "Victoria and Albert Museum",
+      "human_url": "https://www.vam.ac.uk/collections/posters",
+      "agent_access": "api",
+      "agent_documentation_url": "https://developers.vam.ac.uk/",
+      "focus": "International posters, material culture, and print",
+      "suggested_queries": [
+        "lithography",
+        "exhibition poster",
+        "transport poster"
+      ],
+      "rights": "Check the individual object record before reuse.",
+      "access_notes": "See official API and image-use documentation."
+    },
+    {
+      "id": "nmaahc",
+      "name": "National Museum of African American History and Culture",
+      "human_url": "https://nmaahc.si.edu/explore/collection/design",
+      "agent_access": "api",
+      "agent_documentation_url": "https://www.si.edu/openaccess/devtools",
+      "focus": "African American design, music graphics, social movements",
+      "suggested_queries": [
+        "Black graphic design",
+        "Gail Anderson",
+        "music poster"
+      ],
+      "rights": "Check the individual object record before reuse.",
+      "access_notes": "Smithsonian Open Access provides API registration and bulk metadata; filter to the relevant museum."
+    },
+    {
+      "id": "europeana",
+      "name": "Europeana",
+      "human_url": "https://www.europeana.eu/en/collections",
+      "agent_access": "api",
+      "agent_documentation_url": "https://www.europeana.eu/en/apis",
+      "focus": "Cross-institution European cultural heritage",
+      "suggested_queries": [
+        "Art Deco poster",
+        "Polish poster",
+        "advertising lithograph"
+      ],
+      "rights": "Check the individual object record before reuse.",
+      "access_notes": "API key requires a free Europeana account."
+    }
+  ],
+  "research_fields": [
+    "source_id",
+    "object_id",
+    "title",
+    "creator",
+    "date",
+    "country_or_region",
+    "medium",
+    "object_url",
+    "rights_statement",
+    "image_url_if_permitted",
+    "principles_observed",
+    "access_date",
+    "verification_status"
+  ]
+}
