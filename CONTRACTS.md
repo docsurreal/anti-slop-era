@@ -29,7 +29,7 @@ const brief: DesignBrief = {
 
 TypeScript declarations are compile-time assistance. JSON data entering an application must be validated at runtime using an appropriate Draft 2020-12 validator; a type assertion alone does not validate data. Use `CritiqueResult` only after actual inspection supports a scored verdict. If inspection is unavailable, follow the existing skill's unverified response guidance without fabricating a score. The brief is an optional interoperability shape, not a replacement for the human's actual brief.
 
-Schemas enforce structural requirements and selected constraints (e.g. positive dimensions, enumerated statuses, nonempty findings, nonnegative score). They do not validate source authenticity, rights, safe-area correctness, print specifications, mathematical ratio equivalence, score totals or verdict correspondence, visual quality or human approval. Those checks remain in the appropriate skill or consumer. URL format checking depends on validator support; a simple absolute URI pattern also rejects obvious malformed values. Keep schemas and TypeScript exports aligned when evolving the source data.
+Schemas enforce structural requirements and selected constraints (e.g. positive dimensions, enumerated statuses, nonempty finding fields, nonnegative score). They do not validate source authenticity, rights, safe-area correctness, print specifications, mathematical ratio equivalence, score totals or verdict correspondence, visual quality or human approval. Those checks remain in the appropriate skill or consumer. URL format checking depends on validator support; a simple absolute URI pattern also rejects obvious malformed values. Keep schemas and TypeScript exports aligned when evolving the source data.
 
 ## Development checks
 
