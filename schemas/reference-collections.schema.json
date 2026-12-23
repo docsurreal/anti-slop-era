@@ -1,0 +1,111 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ReferenceRegistry",
+  "$ref": "#/$defs/ReferenceRegistry",
+  "$defs": {
+    "ReferenceCollection": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "human_url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^[A-Za-z][A-Za-z0-9+.-]*:[^\\s]+$"
+        },
+        "agent_access": {
+          "enum": [
+            "web",
+            "graphql",
+            "dataset",
+            "json-http",
+            "api"
+          ]
+        },
+        "agent_documentation_url": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "uri",
+          "pattern": "^[A-Za-z][A-Za-z0-9+.-]*:[^\\s]+$"
+        },
+        "focus": {
+          "type": "string",
+          "minLength": 1
+        },
+        "suggested_queries": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "rights": {
+          "type": "string",
+          "minLength": 1
+        },
+        "access_notes": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "human_url",
+        "agent_access",
+        "agent_documentation_url",
+        "focus",
+        "suggested_queries",
+        "rights",
+        "access_notes"
+      ],
+      "additionalProperties": false
+    },
+    "ReferenceRegistry": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "status": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ReferenceCollection"
+          }
+        },
+        "research_fields": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "required": [
+        "name",
+        "version",
+        "status",
+        "sources",
+        "research_fields"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

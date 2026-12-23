@@ -3,7 +3,7 @@ name: anti-slop-poster
 description: Design intentional posters, flyers and print pieces using subject-driven concepts, visual references and a critical design audit.
 metadata:
   author: Doc Surreal
-  version: 1.6.0
+  version: 1.7.0
 ---
 
 # Anti-Slop Poster
@@ -11,6 +11,8 @@ metadata:
 Developed by Doc Surreal.
 
 ## Agent activation
+
+Optional: if consuming the JSON registries or returning structured records programmatically, use [CONTRACTS.md](./CONTRACTS.md) and the linked JSON Schemas. Ordinary design use requires no language tooling or installation. Validate input and output structure when the runtime supports it; the schema does not replace visual inspection or human review.
 
 Apply this skill to the design, critique, revision or research of posters, flyers and print pieces. Use the user's brief, artwork and constraints as the authoritative creative direction. When the task is a critique, provide findings and suggested corrections without modifying the artifact unless requested.
 
