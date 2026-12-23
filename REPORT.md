@@ -67,3 +67,7 @@ The consumer requested a shared set of print and social media design formats. Ad
 ## Design fundamentals module (v1.5.0)
 
 Added DESIGN-FUNDAMENTALS.md with content priority, visual hierarchy, weights, type scales, spacing, margin/padding/gap distinctions, grid guidance, icon library links and usage/license notes. Linked official design system resources (Carbon, USWDS, GOV.UK), W3C accessibility guidance and six icon projects. The skill now explicitly directs agents to apply these principles and audit them in the rendered design. Example numerical scales remain flexible starting points. Official source pages were reviewed and no icon assets were vendored. Design performance, actual asset license compliance and rendered accessibility are still subject to per-project validation.
+
+## Negative-design rubric (v1.6.0)
+
+The user supplied Claude's visual slop rubric (v2.0), comprising 5 shared, 4 art, 4 poster and 4 design tells. Preserved its fields, weights, thresholds, exceptions and output shape in anti-slop-rubric.json. Added a human-facing WHAT-NOT-TO-DO.md guide and integrated the rubric with the existing skill audit. The guide requires observed locations, avoids duplicate scoring, treats unavailable renders as unverified and maintains separate project acceptance checks. The supplied thresholds are an editing heuristic, not a calibrated detector; no scoring accuracy or inter-rater agreement has been demonstrated. No existing historical, format or design-fundamentals data was removed.

@@ -3,7 +3,7 @@ name: anti-slop-poster
 description: Design intentional posters, flyers and print pieces using subject-driven concepts, visual references and a critical design audit.
 metadata:
   author: Doc Surreal
-  version: 1.5.0
+  version: 1.6.0
 ---
 
 # Anti-Slop Poster
@@ -99,6 +99,8 @@ Reject unmotivated gradients, glowing orbs, glassmorphism, rounded UI cards, gen
 Use the requested design medium. When editable output is requested, prefer self-contained SVG or HTML/CSS with a defined grid and palette variables; preserve source and asset provenance. Use licensed fonts and images. For print, confirm trim size, printer-specific bleed, safe margins, effective raster resolution (normally 300 ppi at final placed size), legibility and color requirements. Default small print to at least 9 pt where practical. Do not claim press readiness without checking the actual export against printer specifications. Never leave placeholder copy in a final deliverable.
 
 ## 7. Audit
+
+For critique and quality checks, consult [WHAT-NOT-TO-DO.md](./WHAT-NOT-TO-DO.md) and load [anti-slop-rubric.json](./anti-slop-rubric.json). Inspect shared tells plus the primary medium (art, poster or design). Point to actual locations, evidence, relevant exceptions and corrective actions. Count each tell only once and avoid double-counting the same defect. Use the supplied score bands as an editing heuristic; judge intentional choices against the brief. If the rendered work is unavailable, disclose inspection as unverified and do not invent a score or claim it is clear. Resolve production, copy, rights and other acceptance failures independently of the rubric's score. For a requested critique, return the rubric's structured findings, strongest choice and first fix; for normal delivery, keep the summary concise unless more detail is requested.
 
 Inspect the rendered design before delivery whenever possible. Fix failures and repeat the audit.
 

@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.6.0 — 2026-12-22
+- Added WHAT-NOT-TO-DO.md, the human-facing negative-design and correction guide.
+- Preserved the supplied Claude rubric as anti-slop-rubric.json, revision 2.0, with 17 categorized tells, weights, exceptions and structured critique output.
+- Integrated evidence-based scoring with the design skill; added guidance on missing renders, duplicate defects, intentional exceptions and separate production checks.
+- Linked both files from README and recorded validation limits.
+
 ## 1.5.0 — 2026-12-22
 - Added Design Fundamentals for visual hierarchy, typographic weight, grids, spacing, padding, and icon selection.
 - Linked six official icon libraries with license references and authoritative design-system and accessibility resources.

@@ -23,6 +23,10 @@ Read [SKILL.md](./SKILL.md) and the [machine-readable reference registry](./refe
 
 [Poster History & Style Guide](./POSTER-HISTORY.md) provides human-facing discovery paths from historical lithography and Art Nouveau to modernism, community print, counterculture and contemporary design. Use source records to build a reference set; check item-level rights before reproducing imagery.
 
+## What not to do
+
+[What Not to Do](./WHAT-NOT-TO-DO.md) provides an evidence-based critique guide covering art, posters and graphic design, with specific visual failure patterns, exceptions and corrective actions. Agents can load the [machine-readable critique rubric](./anti-slop-rubric.json). The scoring is a design editing heuristic, not proof of AI use.
+
 ## Visual design fundamentals
 
 [Design Fundamentals](./DESIGN-FUNDAMENTALS.md) provides human and agent guidance for visual hierarchy, typography, visual weight, grids, spacing, padding, margins, icon selection and accessibility. It includes official links to icon libraries and design learning resources. Apply these principles to the subject and medium.
@@ -36,6 +40,8 @@ Use the [production format guide](./FORMAT-GUIDE.md) to choose print trim sizes,
 - [SKILL.md](./SKILL.md) — reusable design and audit instructions.
 - [reference-collections.json](./reference-collections.json) — source registry for research.
 - [POSTER-HISTORY.md](./POSTER-HISTORY.md) — chronological, human-facing style guide.
+- [WHAT-NOT-TO-DO.md](./WHAT-NOT-TO-DO.md) — negative-design critique and corrections.
+- [anti-slop-rubric.json](./anti-slop-rubric.json) — supplied structured inspection rubric.
 - [DESIGN-FUNDAMENTALS.md](./DESIGN-FUNDAMENTALS.md) — design principles, spacing, type and icon resources.
 - [FORMAT-GUIDE.md](./FORMAT-GUIDE.md) — human-readable print and social media dimensions.
 - [format-registry.json](./format-registry.json) — machine-readable production presets.
@@ -44,4 +50,4 @@ Use the [production format guide](./FORMAT-GUIDE.md) to choose print trim sizes,
 
 ## Status
 
-Public build v1.5.0. The instructions and source registry are provided for evaluation. Review the report for what has been tested. Rights to referenced third-party artwork remain governed by their respective terms; reference links are not reproduction licenses. No project-wide license has been declared.
+Public build v1.6.0. The instructions and source registry are provided for evaluation. Review the report for what has been tested. Rights to referenced third-party artwork remain governed by their respective terms; reference links are not reproduction licenses. No project-wide license has been declared.

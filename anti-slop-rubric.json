@@ -1,0 +1,221 @@
+{
+  "id": "ai_slop_visual",
+  "name": "AI Slop: Art, Posters, and Design",
+  "version": "2.0",
+  "definition": "Visual work where default output stands in for decisions. It looks finished at a glance, but on inspection nothing was chosen for this subject, this audience, or this message.",
+  "core_test": "Swap in a different subject, brand, or event. If the piece still works unchanged, it is probably slop.",
+  "not_slop": [
+    "Using AI tools. Slop describes missing judgment, not the tool.",
+    "Maximalism, symmetry, gradients, condensed type, or grain used on purpose.",
+    "Rough, naive, or amateur work with a clear point of view."
+  ],
+  "scoring": {
+    "weights": {
+      "strong": 3,
+      "moderate": 2,
+      "weak": 1
+    },
+    "method": "Add the weight of each tell you can point to in the piece. Use the shared tells plus the one matching medium.",
+    "verdicts": [
+      {
+        "min": 0,
+        "max": 3,
+        "label": "clear"
+      },
+      {
+        "min": 4,
+        "max": 7,
+        "label": "needs_editing"
+      },
+      {
+        "min": 8,
+        "max": null,
+        "label": "slop"
+      }
+    ],
+    "rules": [
+      "Name the exact location of every tell. No location, no points.",
+      "Weak tells alone can never produce a slop verdict. Cap at needs_editing.",
+      "If an exception applies, score that tell zero.",
+      "The score rates design quality. It does not prove a piece was made with AI."
+    ]
+  },
+  "tells": {
+    "shared": [
+      {
+        "id": "no_focal_hierarchy",
+        "name": "Everything Shouts",
+        "weight": "strong",
+        "look_for": "Every area has the same detail, contrast, and saturation. Squint and no single element comes forward.",
+        "why_it_fails": "The viewer gets no entry point and no reading order.",
+        "exception": "All-over pattern or deliberate density with a controlled rhythm.",
+        "fix": "Pick one dominant element. Make everything else smaller, quieter, or gone."
+      },
+      {
+        "id": "filler_detail",
+        "name": "Detail Without Information",
+        "weight": "strong",
+        "look_for": "Particles, sparks, swirls, floating shapes, circuit lines, or ornament that could be deleted without losing meaning.",
+        "why_it_fails": "It imitates effort while diluting the idea.",
+        "exception": "Ornament drawn from the subject, culture, or period being referenced.",
+        "fix": "Delete each element in turn. Restore only what is missed."
+      },
+      {
+        "id": "stock_metaphor",
+        "name": "First-Idea Symbolism",
+        "weight": "moderate",
+        "look_for": "Glowing brains, lightbulbs, robot handshakes, lone figures facing a huge glowing horizon, hands reaching toward light.",
+        "why_it_fails": "It illustrates the category, not this specific message.",
+        "exception": "The cliche is being subverted or parodied.",
+        "fix": "Use an object, place, or moment that belongs only to this subject."
+      },
+      {
+        "id": "default_palette",
+        "name": "Unchosen Color",
+        "weight": "weak",
+        "look_for": "Teal and orange, purple-to-blue neon on near-black, or cream with sage or terracotta, with no link to the subject.",
+        "why_it_fails": "The color signals a trend instead of a mood, place, or brand.",
+        "exception": "Existing brand colors, or a palette with a reason someone can state.",
+        "fix": "Sample color from real source material, then limit it and give each color a job."
+      },
+      {
+        "id": "style_soup",
+        "name": "Style Soup",
+        "weight": "moderate",
+        "look_for": "Conflicting rendering styles, line weights, or eras in one piece, such as a photoreal face, vector icons, and a watercolor background.",
+        "why_it_fails": "The parts look generated separately and never art-directed together.",
+        "exception": "Collage or mixed media where the clash is the concept.",
+        "fix": "Commit to one rendering language and redraw or remove whatever breaks it."
+      }
+    ],
+    "art": [
+      {
+        "id": "sourceless_light",
+        "name": "Light From Nowhere",
+        "weight": "moderate",
+        "look_for": "Rim light, glow, or golden haze with no source, shadows that disagree, or objects that cast none.",
+        "why_it_fails": "Form and space stop being believable, so mood becomes a filter.",
+        "exception": "Flat, graphic, or surreal work that sets its own lighting rules and keeps them.",
+        "fix": "Choose a light source and make every shadow answer to it."
+      },
+      {
+        "id": "plastic_surface",
+        "name": "Everything Is the Same Material",
+        "weight": "moderate",
+        "look_for": "Skin, cloth, metal, and wood share one smooth, airbrushed finish.",
+        "why_it_fails": "Touch, age, and weight disappear.",
+        "exception": "Intentional vinyl, airbrush, or toy aesthetics.",
+        "fix": "Vary edge, grain, and reflectivity by material. Leave visible marks."
+      },
+      {
+        "id": "broken_construction",
+        "name": "Broken Construction",
+        "weight": "strong",
+        "look_for": "Merged fingers, straps that go nowhere, jewelry fused to skin, architecture that cannot stand, patterns that melt at the edges.",
+        "why_it_fails": "It shows nobody looked closely before publishing.",
+        "exception": "Consistent, purposeful distortion, as in surrealism or cubism.",
+        "fix": "Zoom to 200 percent, trace every object from end to end, and redraw what fails."
+      },
+      {
+        "id": "vacant_subject",
+        "name": "Vacant Subject",
+        "weight": "moderate",
+        "look_for": "A symmetrical, idealized face with a neutral stare, centered and posed, doing nothing in particular.",
+        "why_it_fails": "There is no person, story, or tension to hold attention.",
+        "exception": "Iconic, devotional, or fashion portraiture where stillness is the point.",
+        "fix": "Give the subject an action, a flaw, a specific place, or a reason to be there."
+      }
+    ],
+    "poster": [
+      {
+        "id": "almost_text",
+        "name": "Almost-Text",
+        "weight": "strong",
+        "look_for": "Warped letters, misspellings, fake fine print, or invented logos, dates, and sponsors.",
+        "why_it_fails": "A poster exists to communicate. False or unreadable copy breaks that job.",
+        "exception": "Asemic or abstract lettering that is clearly not meant to be read.",
+        "fix": "Set all copy as live type and proofread every word against the brief."
+      },
+      {
+        "id": "fails_at_distance",
+        "name": "Fails at Distance",
+        "weight": "strong",
+        "look_for": "At thumbnail size, you cannot tell what it is for or find the title.",
+        "why_it_fails": "Posters are read in seconds, often while moving.",
+        "exception": "Work built to reward close viewing that still has a strong silhouette from afar.",
+        "fix": "Design at thumbnail size first. Order the information as what, when, where, then the rest."
+      },
+      {
+        "id": "pasted_type",
+        "name": "Type Pasted on Picture",
+        "weight": "moderate",
+        "look_for": "A headline dropped over a finished image and rescued with a glow, outline, or dark gradient.",
+        "why_it_fails": "Type and image compete instead of forming one composition.",
+        "exception": "A deliberate caption or overprint approach with solid contrast.",
+        "fix": "Reserve space for type from the first sketch, or let type become the image."
+      },
+      {
+        "id": "default_display_type",
+        "name": "Default Display Type",
+        "weight": "weak",
+        "look_for": "Tall condensed sans or faux brush script with stock spacing and no connection to the subject.",
+        "why_it_fails": "It says 'poster' without saying which poster.",
+        "exception": "Condensed type chosen for long words, narrow formats, or a real historical reference.",
+        "fix": "Choose type for its voice, then kern it, scale it hard, or draw it."
+      }
+    ],
+    "design": [
+      {
+        "id": "template_skeleton",
+        "name": "Template Skeleton",
+        "weight": "moderate",
+        "look_for": "Centered headline, subline, three equal icon cards, divider, repeat, whatever the content is.",
+        "why_it_fails": "The content was poured into a layout instead of shaping it.",
+        "exception": "Familiar UI patterns that help people complete a task.",
+        "fix": "Rank the content first, then give the most important item visibly more space."
+      },
+      {
+        "id": "decorative_ui",
+        "name": "Badge and Icon Confetti",
+        "weight": "moderate",
+        "look_for": "Pills, seals, sparkles, emoji bullets, or an icon beside every line, none of which adds meaning.",
+        "why_it_fails": "Decoration poses as information and slows scanning.",
+        "exception": "Icons that aid recognition, status, or navigation.",
+        "fix": "Keep a badge only if removing it loses a fact."
+      },
+      {
+        "id": "uniform_treatment",
+        "name": "One Treatment for Everything",
+        "weight": "weak",
+        "look_for": "The same corner radius, shadow, padding, and card on every element.",
+        "why_it_fails": "Importance and grouping become invisible.",
+        "exception": "A documented design system with clear hierarchy inside it.",
+        "fix": "Use spacing and scale to show relationships. Save containers for things that need containing."
+      },
+      {
+        "id": "fake_substance",
+        "name": "Fake Substance",
+        "weight": "strong",
+        "look_for": "Invented statistics, testimonials, or charts with no data, plus slogans that fit any company.",
+        "why_it_fails": "It misleads people and damages trust in the real content.",
+        "exception": "Clearly labeled placeholder content in a draft.",
+        "fix": "Use real facts, or leave the space empty until you have them."
+      }
+    ]
+  },
+  "output_format": {
+    "medium": "art | poster | design",
+    "score": "number",
+    "verdict": "clear | needs_editing | slop",
+    "findings": [
+      {
+        "tell_id": "string",
+        "location": "string",
+        "evidence": "string",
+        "fix": "string"
+      }
+    ],
+    "strongest_choice": "The one decision worth keeping",
+    "first_fix": "The single change with the biggest payoff"
+  }
+}
