@@ -1,0 +1,292 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CritiqueRubric",
+  "$ref": "#/$defs/CritiqueRubric",
+  "$defs": {
+    "Medium": {
+      "enum": [
+        "art",
+        "poster",
+        "design"
+      ]
+    },
+    "Verdict": {
+      "enum": [
+        "clear",
+        "needs_editing",
+        "slop"
+      ]
+    },
+    "Severity": {
+      "enum": [
+        "strong",
+        "moderate",
+        "weak"
+      ]
+    },
+    "DesignTell": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "weight": {
+          "$ref": "#/$defs/Severity"
+        },
+        "look_for": {
+          "type": "string",
+          "minLength": 1
+        },
+        "why_it_fails": {
+          "type": "string",
+          "minLength": 1
+        },
+        "exception": {
+          "type": "string",
+          "minLength": 1
+        },
+        "fix": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "weight",
+        "look_for",
+        "why_it_fails",
+        "exception",
+        "fix"
+      ],
+      "additionalProperties": false
+    },
+    "VerdictBand": {
+      "type": "object",
+      "properties": {
+        "min": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "max": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "label": {
+          "$ref": "#/$defs/Verdict"
+        }
+      },
+      "required": [
+        "min",
+        "max",
+        "label"
+      ],
+      "additionalProperties": false
+    },
+    "CritiqueRubric": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "definition": {
+          "type": "string",
+          "minLength": 1
+        },
+        "core_test": {
+          "type": "string",
+          "minLength": 1
+        },
+        "not_slop": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "scoring": {
+          "type": "object",
+          "properties": {
+            "weights": {
+              "type": "object",
+              "properties": {
+                "strong": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "moderate": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "weak": {
+                  "type": "integer",
+                  "minimum": 1
+                }
+              },
+              "required": [
+                "strong",
+                "moderate",
+                "weak"
+              ],
+              "additionalProperties": false
+            },
+            "method": {
+              "type": "string",
+              "minLength": 1
+            },
+            "verdicts": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/VerdictBand"
+              }
+            },
+            "rules": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          },
+          "required": [
+            "weights",
+            "method",
+            "verdicts",
+            "rules"
+          ],
+          "additionalProperties": false
+        },
+        "tells": {
+          "type": "object",
+          "properties": {
+            "shared": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/DesignTell"
+              }
+            },
+            "art": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/DesignTell"
+              }
+            },
+            "poster": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/DesignTell"
+              }
+            },
+            "design": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/DesignTell"
+              }
+            }
+          },
+          "required": [
+            "shared",
+            "art",
+            "poster",
+            "design"
+          ],
+          "additionalProperties": false
+        },
+        "output_format": {
+          "type": "object",
+          "properties": {
+            "medium": {
+              "type": "string",
+              "minLength": 1
+            },
+            "score": {
+              "type": "string",
+              "minLength": 1
+            },
+            "verdict": {
+              "type": "string",
+              "minLength": 1
+            },
+            "findings": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "tell_id": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "location": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "evidence": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "fix": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "tell_id",
+                  "location",
+                  "evidence",
+                  "fix"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "strongest_choice": {
+              "type": "string",
+              "minLength": 1
+            },
+            "first_fix": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "medium",
+            "score",
+            "verdict",
+            "findings",
+            "strongest_choice",
+            "first_fix"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "version",
+        "definition",
+        "core_test",
+        "not_slop",
+        "scoring",
+        "tells",
+        "output_format"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

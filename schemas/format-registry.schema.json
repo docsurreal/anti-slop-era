@@ -1,0 +1,394 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "FormatRegistry",
+  "$ref": "#/$defs/FormatRegistry",
+  "$defs": {
+    "PhysicalDimensions": {
+      "type": "object",
+      "properties": {
+        "width": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "height": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        }
+      },
+      "required": [
+        "width",
+        "height"
+      ],
+      "additionalProperties": false
+    },
+    "PixelDimensions": {
+      "type": "object",
+      "properties": {
+        "width": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "height": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "required": [
+        "width",
+        "height"
+      ],
+      "additionalProperties": false
+    },
+    "PrintFormat": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "inches": {
+          "$ref": "#/$defs/PhysicalDimensions"
+        },
+        "mm": {
+          "$ref": "#/$defs/PhysicalDimensions"
+        },
+        "pixels_300ppi": {
+          "$ref": "#/$defs/PixelDimensions"
+        },
+        "aspect_ratio": {
+          "type": "string",
+          "minLength": 1
+        },
+        "nominal_aspect_ratio": {
+          "type": "string",
+          "minLength": 1
+        },
+        "canonical_unit": {
+          "enum": [
+            "inches",
+            "mm"
+          ]
+        }
+      },
+      "required": [
+        "name",
+        "inches",
+        "mm",
+        "pixels_300ppi",
+        "aspect_ratio",
+        "canonical_unit"
+      ],
+      "additionalProperties": false
+    },
+    "SocialFormatStatus": {
+      "enum": [
+        "user_supplied_working_preset",
+        "within_documented_photo_range",
+        "documented_minimum_recommendation",
+        "documented_recommendation",
+        "legacy_supplied_preset",
+        "working_preset_ad_ratio_supported",
+        "alternative_working_preset",
+        "documented_ad_recommendation"
+      ]
+    },
+    "SafeZone": {
+      "type": "object",
+      "properties": {
+        "reference_canvas": {
+          "$ref": "#/$defs/PixelDimensions"
+        },
+        "documented": {
+          "$ref": "#/$defs/PixelDimensions"
+        },
+        "recommended_canvas_estimate": {
+          "$ref": "#/$defs/PixelDimensions"
+        },
+        "note": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "reference_canvas",
+        "documented",
+        "recommended_canvas_estimate",
+        "note"
+      ],
+      "additionalProperties": false
+    },
+    "SocialFormat": {
+      "type": "object",
+      "properties": {
+        "width": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "height": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "aspect_ratio": {
+          "type": "string",
+          "minLength": 1
+        },
+        "nominal_aspect_ratio": {
+          "type": "string",
+          "minLength": 1
+        },
+        "status": {
+          "$ref": "#/$defs/SocialFormatStatus"
+        },
+        "source_url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^[A-Za-z][A-Za-z0-9+.-]*:[^\\s]+$"
+        },
+        "checked_on": {
+          "type": "string",
+          "format": "date"
+        },
+        "notes": {
+          "type": "string",
+          "minLength": 1
+        },
+        "safe_zone": {
+          "$ref": "#/$defs/SafeZone"
+        }
+      },
+      "required": [
+        "width",
+        "height",
+        "aspect_ratio",
+        "nominal_aspect_ratio",
+        "status"
+      ],
+      "additionalProperties": false
+    },
+    "VerticalSafeZoneHeuristic": {
+      "type": "object",
+      "properties": {
+        "canvas": {
+          "$ref": "#/$defs/PixelDimensions"
+        },
+        "top_px": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "bottom_px": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "status": {
+          "enum": [
+            "user_supplied_working_heuristic"
+          ]
+        },
+        "notes": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "canvas",
+        "top_px",
+        "bottom_px",
+        "status",
+        "notes"
+      ],
+      "additionalProperties": false
+    },
+    "PrintPosterRegistry": {
+      "type": "object",
+      "properties": {
+        "notes": {
+          "type": "string",
+          "minLength": 1
+        },
+        "default_bleed_example": {
+          "type": "object",
+          "properties": {
+            "inches_per_edge": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            },
+            "mm_per_edge": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            },
+            "notes": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "inches_per_edge",
+            "mm_per_edge",
+            "notes"
+          ],
+          "additionalProperties": false
+        },
+        "us_standard": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/PrintFormat"
+          }
+        },
+        "iso_international": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/PrintFormat"
+          }
+        }
+      },
+      "required": [
+        "notes",
+        "default_bleed_example",
+        "us_standard",
+        "iso_international"
+      ],
+      "additionalProperties": false
+    },
+    "SocialMediaRegistry": {
+      "type": "object",
+      "properties": {
+        "notes": {
+          "type": "string",
+          "minLength": 1
+        },
+        "vertical_safe_zone_heuristic": {
+          "$ref": "#/$defs/VerticalSafeZoneHeuristic"
+        },
+        "instagram": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/$defs/SocialFormat"
+          }
+        },
+        "facebook": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/$defs/SocialFormat"
+          }
+        },
+        "x_twitter": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/$defs/SocialFormat"
+          }
+        },
+        "linkedin": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/$defs/SocialFormat"
+          }
+        },
+        "tiktok": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/$defs/SocialFormat"
+          }
+        },
+        "youtube": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/$defs/SocialFormat"
+          }
+        },
+        "pinterest": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/$defs/SocialFormat"
+          }
+        },
+        "threads": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/$defs/SocialFormat"
+          }
+        },
+        "snapchat": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/$defs/SocialFormat"
+          }
+        }
+      },
+      "required": [
+        "notes",
+        "vertical_safe_zone_heuristic",
+        "instagram",
+        "facebook",
+        "x_twitter",
+        "linkedin",
+        "tiktok",
+        "youtube",
+        "pinterest",
+        "threads",
+        "snapchat"
+      ],
+      "additionalProperties": false
+    },
+    "FormatRegistry": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "updated_on": {
+          "type": "string",
+          "format": "date"
+        },
+        "units": {
+          "type": "object",
+          "properties": {
+            "digital": {
+              "enum": [
+                "pixels"
+              ]
+            },
+            "print_resolution": {
+              "enum": [
+                "ppi"
+              ]
+            }
+          },
+          "required": [
+            "digital",
+            "print_resolution"
+          ],
+          "additionalProperties": false
+        },
+        "print_posters": {
+          "$ref": "#/$defs/PrintPosterRegistry"
+        },
+        "social_media": {
+          "$ref": "#/$defs/SocialMediaRegistry"
+        },
+        "sources": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string",
+            "format": "uri",
+            "pattern": "^[A-Za-z][A-Za-z0-9+.-]*:[^\\s]+$"
+          }
+        }
+      },
+      "required": [
+        "name",
+        "version",
+        "updated_on",
+        "units",
+        "print_posters",
+        "social_media",
+        "sources"
+      ],
+      "additionalProperties": false
+    }
+  }
+}
