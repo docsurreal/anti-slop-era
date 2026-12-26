@@ -1,9 +1,11 @@
 # Changelog
 
-## 1.7.0 — 2026-12-22 (proposed)
+## 1.7.0 — 2026-12-26
 - Added optional TypeScript declarations and six JSON Schema contracts, including an optional design brief and structured output records.
 - Added developer documentation and positive/negative schema and compile-time fixtures.
 - Tested structural validation against the existing registries and verified strict TypeScript compilation. No source registry changes or runtime dependency added.
+- Validation: six schemas and six positive fixtures passed; nine invalid fixtures were rejected. Strict TypeScript compilation and independent @critic PASS were reported at reviewed head `0e1df8e79ad321328a47d46876e8c80235e1073e`.
+- Merged PR [#1](https://github.com/docsurreal/anti-slop-era/pull/1) into `main` on 2026-12-26 (`e87cf26c8288e9de732bae8bbe7f99999071b474`).
 
 ## 1.6.0 — 2026-12-22
 - Added WHAT-NOT-TO-DO.md, the human-facing negative-design and correction guide.
