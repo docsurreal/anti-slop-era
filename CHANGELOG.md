@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.7.0 — 2026-12-22 (proposed)
+- Added optional TypeScript declarations and six JSON Schema contracts, including an optional design brief and structured output records.
+- Added developer documentation and positive/negative schema and compile-time fixtures.
+- Tested structural validation against the existing registries and verified strict TypeScript compilation. No source registry changes or runtime dependency added.
+
 ## 1.6.0 — 2026-12-22
 - Added WHAT-NOT-TO-DO.md, the human-facing negative-design and correction guide.
 - Preserved the supplied Claude rubric as anti-slop-rubric.json, revision 2.0, with 17 categorized tells, weights, exceptions and structured critique output.

@@ -35,6 +35,10 @@ Read [SKILL.md](./SKILL.md) and the [machine-readable reference registry](./refe
 
 Use the [production format guide](./FORMAT-GUIDE.md) to choose print trim sizes, social canvases and safe-zone practices. Agents can read [format-registry.json](./format-registry.json) for structured dimensions and source status. Confirm current printer and platform requirements for the intended output.
 
+## Optional typed contracts
+
+Developers can use [JSON Schema and TypeScript contracts](./CONTRACTS.md) for the existing registries, critique outputs, research records and optional creative briefs. The core Markdown skill remains installation-free.
+
 ## Project files
 
 - [SKILL.md](./SKILL.md) — reusable design and audit instructions.
@@ -45,9 +49,12 @@ Use the [production format guide](./FORMAT-GUIDE.md) to choose print trim sizes,
 - [DESIGN-FUNDAMENTALS.md](./DESIGN-FUNDAMENTALS.md) — design principles, spacing, type and icon resources.
 - [FORMAT-GUIDE.md](./FORMAT-GUIDE.md) — human-readable print and social media dimensions.
 - [format-registry.json](./format-registry.json) — machine-readable production presets.
+- [CONTRACTS.md](./CONTRACTS.md) — optional machine-validation and TypeScript documentation.
+- [types/index.ts](./types/index.ts) — compile-time types.
+- [schemas/](./schemas/) — runtime JSON validation schemas.
 - [REPORT.md](./REPORT.md) — user stories, critique, evidence and validation status.
 - [CHANGELOG.md](./CHANGELOG.md) — documented changes.
 
 ## Status
 
-Public build v1.6.0. The instructions and source registry are provided for evaluation. Review the report for what has been tested. Rights to referenced third-party artwork remain governed by their respective terms; reference links are not reproduction licenses. No project-wide license has been declared.
+Public build v1.7.0. The instructions and source registry are provided for evaluation. Review the report for what has been tested. Rights to referenced third-party artwork remain governed by their respective terms; reference links are not reproduction licenses. No project-wide license has been declared.

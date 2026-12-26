@@ -1,0 +1,94 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CritiqueResult",
+  "$ref": "#/$defs/CritiqueResult",
+  "$defs": {
+    "Medium": {
+      "enum": [
+        "art",
+        "poster",
+        "design"
+      ]
+    },
+    "Verdict": {
+      "enum": [
+        "clear",
+        "needs_editing",
+        "slop"
+      ]
+    },
+    "CritiqueFinding": {
+      "type": "object",
+      "properties": {
+        "tell_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "location": {
+          "type": "string",
+          "minLength": 1
+        },
+        "evidence": {
+          "type": "string",
+          "minLength": 1
+        },
+        "fix": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "tell_id",
+        "location",
+        "evidence",
+        "fix"
+      ],
+      "additionalProperties": false
+    },
+    "CritiqueResult": {
+      "type": "object",
+      "properties": {
+        "medium": {
+          "$ref": "#/$defs/Medium"
+        },
+        "score": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "verdict": {
+          "$ref": "#/$defs/Verdict"
+        },
+        "findings": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/CritiqueFinding"
+          }
+        },
+        "strongest_choice": {
+          "type": "string",
+          "minLength": 1
+        },
+        "first_fix": {
+          "type": "string",
+          "minLength": 1
+        },
+        "inspection_limits": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "required": [
+        "medium",
+        "score",
+        "verdict",
+        "findings",
+        "strongest_choice",
+        "first_fix"
+      ],
+      "additionalProperties": false
+    }
+  }
+}
